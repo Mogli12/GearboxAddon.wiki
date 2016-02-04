@@ -1,0 +1,1 @@
+These are the settings without pressing any control or shift key. 
