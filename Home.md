@@ -1,1 +1,1 @@
-Welcome to the GearboxAddon wiki!
+[Description](https://github.com/Mogli12/GearboxAddon/wiki/Description)
