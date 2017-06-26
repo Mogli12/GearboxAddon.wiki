@@ -1,2 +1,3 @@
+[Deutsch](DE)
 
-[Deutsch](DE.0)
+[English](EN)
