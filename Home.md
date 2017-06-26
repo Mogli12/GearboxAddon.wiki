@@ -1,2 +1,2 @@
 
-[Deutsch](DE-0-Inhaltsverzeichnis)
+[Deutsch](DE.0)
