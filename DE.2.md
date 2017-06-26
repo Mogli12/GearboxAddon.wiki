@@ -10,6 +10,7 @@ Allerdings kann jeder die Tastaturbelegung selber in den Optionen des Landwirtsc
 
 Die meisten Funktionen sein über einfache Tasten ohne Drücken einer Umschalt- oder Steuerungstaste verfügbar.
 
+![](https://github.com/Mogli12/GearboxAddon/blob/master/Documents/keys_de_1.png)
 
 * Gänge wechselt man mit den Tasten Ü/Ä
 * Innerhalb der ersten Gruppe wechselt man mit +/# die Stufe.
