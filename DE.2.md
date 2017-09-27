@@ -27,7 +27,7 @@ Die meisten Funktionen sein über einfache Tasten ohne Drücken einer Umschalt- 
 
 ## Mit der rechten Umschalttaste
 
-![](../blob/master/Documents/keys_de_2.png)
+![](https://github.com/Mogli12/GearboxAddon/blob/master/Documents/keys_de_2.png)
 
 
 ## Weitere nicht zugeordnete Tasten
