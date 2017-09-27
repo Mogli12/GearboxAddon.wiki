@@ -27,7 +27,7 @@ Die meisten Funktionen sein über einfache Tasten ohne Drücken einer Umschalt- 
 
 ## Mit der rechten Umschalttaste
 
-![](../master/Documents/keys_de_2.png)
+![](../blob/master/Documents/keys_de_2.png)
 
 
 ## Weitere nicht zugeordnete Tasten
