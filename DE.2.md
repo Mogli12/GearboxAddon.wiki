@@ -27,7 +27,33 @@ Die meisten Funktionen sein über einfache Tasten ohne Drücken einer Umschalt- 
 
 ## Mit der rechten Umschalttaste
 
+Weitere Funktionen gibt es bei gedrückter rechter Umschalttaste.
+
 ![](https://github.com/Mogli12/GearboxAddon/blob/master/Documents/keys_de_2.png)
 
+* Innerhalb der zweiten Gruppe wechselt man mit +/# die Stufe. Nicht jeder Traktor hat zwei Gruppengetriebe. Das ist aber gerade dann sinnvoll, wenn man zusätzlich zu Gängen und Lastschaltstufen noch zwischen Acker- und Straßengängen umschalten will.
+* Drückt man zusammen mit der Umschalttaste die Taste , (Komma), dann wechselt man zwischen der automatischen und der manuellen Kupplung. Versucht man mit manueller Kupplung zu schalten, dann gibt es ein hässliches Geräusch. Man kann lediglich Lastschaltstufen schalten ohne zu Kuppeln. Beim Speichern des Spiels wird diese Einstellung mit gesichert. 
+* Die Taste 3 zusammen mit der Umschalttaste (de-)aktiviert den Geschwindigkeitsbegrenzer. Man muss weiterhin selber Gas geben, kann aber nicht schneller als eine bestimmte Geschwindigkeit fahren. Die Geschwindigkeit ändert man wie gehabt mit den Tasten 1 und 2 ohne Umschalttaste.
+* Mit der Taste 4 in Kombination mit der rechten Umschalttaste setzt man die aktuelle Geschwindigkeit im Tempomaten. Ist der Tempomat nicht aktiviert, dann wird der Begrenzer automatisch aktiviert.
+* Man kann das Getriebe auch ausschalten. Dann hat man wieder das einfach Getriebe von Giants zusammen mit den normalen Motordaten. Beim Speichern des Spiels wird diese Einstellung mit gesichert. Diese Taste wirkt sich auf alle Fahrzeuge im Spiel aus.
+
+
+## Mit der rechten Steuerungstaste
+
+Zusätzlich gibt es noch einige Funktionen bei gedrückter rechter Steuerungstaste.
+
+![](https://github.com/Mogli12/GearboxAddon/blob/master/Documents/keys_de_3.png)
 
 ## Weitere nicht zugeordnete Tasten
+
+Es gibt noch weitere Tasten um Gänge direkt anzuwählen. Diese Tasten sind standardmäßig nicht zugeordnet. 
+* 1. Gang: BUTTON_9 (mrGearboxMogliGEAR1)
+* 2. Gang: BUTTON_10 (mrGearboxMogliGEAR2) 
+* 3. Gang: BUTTON_11 (mrGearboxMogliGEAR3)
+* 4. Gang: BUTTON_12 (mrGearboxMogliGEAR4)
+* 5. Gang: BUTTON_13 (mrGearboxMogliGEAR5)
+* 6. Gang: BUTTON_14 (mrGearboxMogliGEAR6)
+* 1. Rückwärtsgang: BUTTON_15 (mrGearboxMogliGEARR)
+* Vorwärts (mrGearboxMogliGEARFWD)
+* Rückwärts (mrGearboxMogliGEARBACK)
+* Analoge Kupplung (mrGearboxMogliCLUTCH)
