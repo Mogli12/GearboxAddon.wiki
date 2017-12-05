@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
 * [Beschreibung](DE.1)
-		* [Tempomat](DE.1#tempomat)
-		* [Helfer und Courseplay](DE.1#helfer-und-courseplay)
-		* [Mähdrescher und Feldhäcksler](DE.1#mähdrescher-und-feldhäcksler)
-		* [Konfigurierte Fahrzeuge](DE.1#konfigurierte-fahrzeuge)
+    * [Tempomat](DE.1#tempomat)
+    * [Helfer und Courseplay](DE.1#helfer-und-courseplay)
+    * [Mähdrescher und Feldhäcksler](DE.1#mähdrescher-und-feldhäcksler)
+    * [Konfigurierte Fahrzeuge](DE.1#konfigurierte-fahrzeuge)
 * [Tastaturbelegung](DE.2)
     * [Einfache Tasten](DE.2#einfache-tasten)
     * [Mit der rechten Umschalttaste](DE.2#mit-der-rechten-umschalttaste)
