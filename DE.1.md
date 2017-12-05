@@ -1,8 +1,8 @@
 # Beschreibung
 
-Dieses ist die Fortsetzung des Mods MoreRealistic GearboxAddon für LS13. Seit LS15 funktioniert er sogar ohne MoreRealistic.
+Nicht jeder Traktor hat ein stufenloses Getriebe. Und selbst die stufenlosen Getriebe sind nicht so einfach aufgebaut wie das Standardgetriebe im Landwirtschafts Simulator. 
 
-Nicht jeder Traktor hat ein stufenloses Getriebe. Und selbst die stufenlosen Getriebe sind nicht so einfach aufgebaut wie das FS17 Standardgetriebe. Dieser Mod fügt auf Basis der Konfigurationsdatei gearboxAddonConfig.xml den dort konfigurierten Traktoren nachträglich eine Gangschaltung hinzu. Dabei können ganz unterschiedliche Getriebe simuliert werden. Es gibt klassische Getriebe mit Gängen, ein oder zwei Gruppen und den Rückwärtsgängen als Gang, in der ersten oder zweiten Gruppe oder als Wendeschaltung. Wenn man die Schaltzeit auf (knapp über) null verkürzt, dann wird daraus leicht ein Lastschaltgetriebe. In modernen Traktoren werden die Lastschaltstufen dann oft auch automatisch geschaltet.
+Dieses Script fügt vielen Fahrzeugen nachträglich eine Gangschaltung hinzu. Dabei können ganz unterschiedliche Getriebe simuliert werden. Es gibt klassische Getriebe mit Gängen, ein oder zwei Gruppen und den Rückwärtsgängen als Gang, in der ersten oder zweiten Gruppe oder als Wendeschaltung. Wenn man die Schaltzeit auf null verkürzt, dann wird daraus leicht ein Lastschaltgetriebe. In modernen Traktoren werden die Lastschaltstufen dann oft auch automatisch geschaltet.
 
 Neben normalen Stufengetrieben werden auch stufenlose Getriebe unterstützt. Es gibt Modelle mit ein oder zwei Gängen wie bei Fendt Vario. Andere Modelle kombinieren vier automatisch geschaltete mechanische Gänge mit einem stufenlosen hydrostatischen Antrieb. Alle diese stufenlosen Getriebe haben gemeinsam, dass sich der Wirkungsgrad ja nach Übersetzung recht stark ändert.
 
